@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>王麒森 · 全栈 AI Agent 研发工程师</title>
-<meta name="description" content="王麒森 — 全栈 AI Agent 研发工程师。从 0 到 1 搭建三个 AI 内容平台与一套共享 Agent 底座，支撑 130+ 人团队日常生产，人均产能提升 5–10 倍。熟悉 LangGraph / LangChain / MCP、DeepSeek / Qwen / 豆包 / GLM / Kimi 等模型接入与 React / Node.js / Python 全栈；具备垂直小模型（SLM）QLoRA / SFT 微调、留出集验收与 LoRA 适配器多机部署经验。AI 参与制作的网络大电影登腾讯视频冒险榜 TOP1。另有展会交互机器人、NFC 智能价签等智能硬件与多模态交互产品经验。现居苏州，可实地坐班。" />
+<meta name="description" content="王麒森 — 全栈 AI Agent 研发工程师。作为研发负责人统筹制作管线与制片成本平台，公司出品的 3 部网络大电影登顶腾讯视频分类电影榜 TOP 1。熟悉 Agent 编排、RAG，以及 Qwen3.5 的 SFT / RLHF、剪枝、量化与蒸馏。现居苏州，可实地坐班。" />
 <meta name="author" content="王麒森" />
 <meta name="theme-color" content="#f6f4ef" />
 <meta property="og:type" content="profile" />
@@ -87,7 +87,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
 .headline em{font-style:normal; color:var(--accent-ink)}
 
 /* 成果卡片：大数字 + 对比基线 + 来源 */
-.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.55rem; margin-top:1rem}
+.stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem; margin-top:1rem}
 .card{position:relative; background:var(--surface); border:1px solid var(--line-soft); border-radius:8px; padding:.68rem .82rem .72rem; display:flex; flex-direction:column}
 .card .ck{font-size:.72rem; color:var(--muted); line-height:1.4}
 .card .cv{margin-top:.2rem; font-size:1.34rem; font-weight:700; line-height:1.2; font-variant-numeric:tabular-nums; color:var(--ink); white-space:nowrap}
@@ -188,6 +188,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
       <p class="eyebrow">Resume · Full-stack AI Agent Engineer</p>
       <h1 class="name">王麒森</h1>
       <p class="role">全栈 AI Agent 研发工程师 <small>架构设计 + 核心链路代码 · 2025.11 起带队约 10 人</small></p>
+      <p class="intent"><b>专业身份：</b>TalentsAI 注册专家 · 优达教培合作行业专家 · 研途教育合作讲师</p>
       <p class="intent"><b>求职意向：</b>全栈 AI Agent 研发工程师（Agent 设计、编排与全栈落地）｜兼顾垂直小模型微调与部署、RAG 检索工程、AI 内容平台 0→1、机器人 / 智能终端多模态交互</p>
       <ul class="contact">
         <li><a href="tel:15614668674">156 1466 8674</a></li>
@@ -212,7 +213,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
         <span>Prompt Engineering</span><span>CoT / ReAct / Few-shot</span><span>Function / Tool Calling</span><span>Structured Output</span><span>Streaming</span><span>上下文管理</span><span>Memory</span><span>Guardrails</span><span>自纠错 / 检查点</span><span>Human-in-the-loop</span>
       </dd></div>
       <div><dt>模型 · 选型</dt><dd>
-        <span>GPT / Claude</span><span>DeepSeek</span><span>通义千问 Qwen</span><span>Llama</span><span>豆包 / Seedance</span><span>智谱 GLM</span><span>Kimi</span><span>Vidu</span><span>vLLM / Ollama 私有化部署</span><span>模型量化</span><span>SLM</span><span>QLoRA / LoRA</span><span>SFT</span><span>Unsloth / PEFT</span><span>适配器部署</span><span>留出集评测</span><span>模型网关</span>
+        <span>GPT / Claude</span><span>DeepSeek</span><span>Qwen3.5</span><span>Llama</span><span>豆包 / Seedance</span><span>智谱 GLM</span><span>Kimi</span><span>Vidu</span><span>vLLM / Ollama</span><span>SFT / RLHF</span><span>剪枝</span><span>量化</span><span>蒸馏</span><span>LoRA</span><span>模型网关</span>
       </dd></div>
       <div><dt>RAG · 评测</dt><dd>
         <span>文档解析</span><span>Embedding / bge-m3</span><span>pgvector / HNSW</span><span>Milvus / Qdrant / Chroma</span><span>多路召回</span><span>Hybrid Search</span><span>Rerank</span><span>反幻觉策略</span><span>查询归一化</span><span>RAGAS</span><span>幻觉率</span><span>LLM-as-a-Judge</span><span>Golden 集</span><span>灰度 A/B</span>
@@ -238,20 +239,20 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
   <section class="sec" id="summary">
     <div class="sec-head"><span class="idx">01</span><h2>个人概述</h2></div>
     <div class="sec-body">
-      <p class="headline">从 0 到 1 搭建三个 AI 内容平台与一套共享 Agent 底座，主导整体架构并亲自编写编排、检索与可靠投递等核心链路代码，支撑 <em>130+ 人</em>团队日常生产，人均产能提升 <em>5–10 倍</em>。</p>
+      <p class="headline">从 0 到 1 搭建三个 AI 内容平台、共享 Agent 底座，以及制片管理与成本计算平台。作为研发负责人统筹整条制作管线，并编写编排、检索与可靠投递等核心代码。公司出品的 3 部网络大电影登顶腾讯视频分类电影榜 TOP 1，用来验证这套 Agent 能力。支撑 <em>130+ 人</em>日常生产，人均产能提升 <em>5–10 倍</em>。</p>
 
       <div class="stats">
         <div class="card hl">
           <span class="badge">外部榜单</span>
-          <p class="ck">腾讯视频 · 冒险榜</p>
-          <p class="cv">TOP 1</p>
-          <p class="cd">AI 参与制作的网络大电影《青铜天门之楼兰星骸》</p>
+          <p class="ck">腾讯视频 · 分类电影榜</p>
+          <p class="cv">TOP 1 <small>×3</small></p>
+          <p class="cd">《诡异降临》《青铜天门之楼兰星骸》《饥明之血疫出现》同期登顶</p>
         </div>
         <div class="card hl">
           <span class="badge">外部榜单</span>
-          <p class="ck">腾讯火龙漫剧 · 首发榜</p>
-          <p class="cv">4 <small>部登榜</small></p>
-          <p class="cd">管线单月自动化产出 50 部、5,000+ 分钟</p>
+          <p class="ck">《宝莲灯之凡心问天》</p>
+          <p class="cv">17009 <small>站内热度</small></p>
+          <p class="cd">腾讯视频双榜 TOP 1，猫眼双榜 TOP 1，抖音话题 2.05 亿+</p>
         </div>
         <div class="card">
           <p class="ck">动画成片成本</p>
@@ -269,25 +270,15 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
           <p class="cd">约等于 75 人的人工日产<span class="was">（人工约 200 条 / 人日）</span></p>
         </div>
         <div class="card">
-          <p class="ck">日常使用人数</p>
-          <p class="cv">130+ <small>人</small></p>
-          <p class="cd">100+ 制作、30+ 投放，人均产能提升 5–10 倍</p>
-        </div>
-        <div class="card">
           <p class="ck">模型调用综合成本</p>
           <p class="cv">−30%+</p>
-          <p class="cd">约 80% 调用经自建网关，叠加本地推理分流</p>
-        </div>
-        <div class="card">
-          <p class="ck">单任务人工介入</p>
-          <p class="cv">5–15 <small>分钟</small></p>
-          <p class="cd">16 个 LLM 节点、端到端 1.5–3 小时的改编任务</p>
+          <p class="cd">网关、本地推理，以及小模型替换部分外部调用</p>
         </div>
       </div>
 
       <dl class="kv">
-        <dt>能力关键词</dt><dd>Agent 设计与编排（状态机、智能体画布、Multi-Agent、人工审批、断点续跑）· Tool Calling / MCP · RAG 检索与效果评测 · 垂直 SLM（Qwen3 QLoRA / SFT、留出集验收、LoRA 适配器多机部署）· 国内主流大模型选型与接入 · LLM 可观测、护栏与生产可靠性 · 模型网关与 GPU 调度 · AI Coding 研发工作流 · 机器人 / 智能硬件多模态交互 · 需求分析与规则产品化 · React / FastAPI 全栈</dd>
-        <dt>背景</dt><dd>日本 JAIST 硕士；此前 5 年兼任软件交付负责人，为中国中车等企业与政府客户交付软件与智能硬件项目（展会交互机器人、NFC 智能价签）</dd>
+        <dt>能力关键词</dt><dd>Agent 设计与编排（状态机、智能体画布、Multi-Agent、人工审批、断点续跑）· Tool Calling / MCP · RAG 检索与效果评测 · Qwen3.5 小模型（SFT / RLHF、剪枝 / 量化 / 蒸馏，替换工作流外部调用）· 国内主流大模型选型与接入 · LLM 可观测、护栏与生产可靠性 · 模型网关与 GPU 调度 · AI Coding 研发工作流 · React / FastAPI 全栈</dd>
+        <dt>背景</dt><dd>日本 JAIST 硕士；此前约 4 年兼任软件交付负责人，为中国中车等企业与政府客户交付软件与智能硬件项目（展会交互机器人、NFC 智能价签）</dd>
       </dl>
     </div>
   </section>
@@ -336,7 +327,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
           <li>权限与审计</li><li>多租户隔离</li><li>JWT / SSO</li><li>outbox</li><li>SKIP LOCKED</li><li>分布式锁</li><li>发版门禁</li>
         </ul>
         <ul class="points">
-          <li><span class="k">效果评测：</span>建立 Agent 端到端评估体系：检索侧用人工标注 Golden 集逐题归因；生成侧用 LLM-as-a-Judge 分维度打分（情节忠实度即幻觉率、本地化合规、人物一致性），并定期与人工评审抽样比对一致性；熟悉 RAGAS 等自动化评估指标（faithfulness、answer relevancy、context precision）；持续监测准确率、幻觉率与执行成本，换模型或改提示词先走灰度 A/B，指标不退化再全量</li>
+          <li><span class="k">效果评测：</span>建立 Agent 端到端评估体系：检索侧用人工标注 Golden 集逐题归因；生成侧用 LLM-as-a-Judge 分维度打分（情节忠实度、本地化合规、人物一致性）。情节忠实度只看是否贴合原文，不把它当成幻觉率。分数定期与人工评审抽样比对；熟悉 RAGAS 等自动化评估指标（faithfulness、answer relevancy、context precision）；持续监测准确率、幻觉率与执行成本，换模型或改提示词先走灰度 A/B，指标不退化再全量</li>
           <li><span class="k">可观测：</span>Langfuse / LangSmith 追踪 LLM 调用链，按节点记录 token、成本、延迟与提示词版本；服务侧接入 OpenTelemetry，熟悉 Prometheus / Grafana 指标告警与 ELK 日志体系；失败按模型、检索、工具、工作流四类归因，按根因修复</li>
           <li><span class="k">可靠性：</span>任务投递用 outbox 模式，Worker 用 <code>SELECT ... FOR UPDATE SKIP LOCKED</code> 竞争取任务，配合幂等写入与分布式锁；内容合规与画面质检设在不可逆节点前，回归用例纳入发版门禁</li>
           <li><span class="k">非功能设计：</span>架构评审必答高可用（多渠道失败切换、超时回收、断点续跑）、成本控制（网关路由、本地推理分流、单任务成本台账）与响应延迟（流式输出、长短任务分队列）三项，按节点监控 token、成本与延迟</li>
@@ -349,13 +340,13 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
         <h3><span class="n">04</span> 模型选型、模型工程与全栈交付</h3>
         <ul class="tags">
           <li>DeepSeek</li><li>Qwen</li><li>豆包 / Seedance</li><li>智谱 GLM</li><li>Kimi</li><li>Vidu</li>
-          <li>GPT / Claude</li><li>Llama</li><li>SLM</li><li>QLoRA / LoRA</li><li>SFT</li><li>Unsloth / PEFT</li><li>适配器部署</li><li>留出集评测</li><li>vLLM</li><li>Ollama</li><li>模型量化</li><li>私有化部署</li><li>ModelScope</li><li>New API 网关</li>
+          <li>GPT / Claude</li><li>Llama</li><li>Qwen3.5</li><li>SFT / RLHF</li><li>剪枝</li><li>量化</li><li>蒸馏</li><li>LoRA</li><li>vLLM</li><li>Ollama</li><li>New API 网关</li>
           <li>React</li><li>React Native</li><li>TypeScript</li><li>Node.js</li><li>Electron</li><li>FastAPI</li><li>Docker Compose</li><li>CI/CD</li><li>Nomad</li>
         </ul>
         <ul class="points">
           <li><span class="k">模型选型：</span>按任务在效果、成本与延迟之间选型：DeepSeek-V3.2 做结构化抽取，长文本高噪声时由 Qwen3-8B 兜底查询归一化，豆包视觉模型做图像理解入库，Seedance 2.0 / Vidu 做视频生成，并配合火山引擎、Vidu 调参；智谱 GLM、Kimi 以及 GPT、Claude 等闭源模型经统一网关接入，供横向对比与失败切换；选型结论由评测集决定，而非凭经验</li>
-          <li><span class="k">模型理解与调优：</span>理解 Transformer 架构与 LLM 推理机制（KV Cache、采样参数、上下文长度与显存的关系），熟悉 GPT、Claude 等闭源模型与 Llama、DeepSeek、Qwen 等开源模型的特性差异；优先用提示词工程解决指令遵循问题，必要时用 SFT / DPO；能区分「微调管格式与风格、RAG 管可变事实」</li>
-          <li><span class="k">模型工程：</span>图像 LoRA 训练角色外观，保证跨镜头一致性；文本侧用 Qwen3-8B 做约 15 秒钩子脚本的 QLoRA / SFT（与检索查询归一化不是同一任务）：数据验收 → 永久留出集 → Unsloth 训练 → 规则评测 → 适配器打包与多机部署（只交基座同版本和适配器，不交训练环境）；用 vLLM / Ollama 在内网 GPU 私有化部署 Qwen3 系列（含量化）及嵌入、重排模型；基于开源 New API 二次开发统一模型网关，以 OpenAI 兼容协议统一出口</li>
+          <li><span class="k">模型理解与调优：</span>理解 Transformer 架构与 LLM 推理机制（KV Cache、采样参数、上下文长度与显存的关系），熟悉 GPT、Claude 等闭源模型与 Llama、DeepSeek、Qwen 等开源模型的特性差异；优先用提示词工程解决指令遵循问题。微调管格式与风格，RAG 管可变事实。</li>
+          <li><span class="k">模型工程：</span>以 Qwen3.5 为基座完成 SFT 与 RLHF，偏好数据、奖励模型和上线节点都已落地，并完成剪枝、量化与蒸馏。微调后的小模型替换内容脚本创作、剧本评价、过审评价等环节，也替换 Agent 工作流里的部分外部模型调用，用于降本增效。角色外观另用图像 LoRA，与文本小模型分开。vLLM / Ollama 在内网 GPU 私有化部署 Qwen 系列及嵌入、重排模型；基于 New API 二次开发统一模型网关，OpenAI 兼容协议统一出口。</li>
           <li><span class="k">全栈：</span>React + TypeScript + Vite 工作台与 Electron 桌面端（三维白模桌面端主干代码本人完成，智能体画布由本人定接口契约并 review）；桌面端接入 SaaS 认证与单点登录；后端主力 Python / FastAPI（REST API、JWT 鉴权、用户与计费系统、异步任务调度），Node.js 用于 Electron 与工具服务，模型网关二次开发与健康探针用 Go；熟悉 React Native 跨端开发</li>
           <li><span class="k">交付：</span>Linux 下用 Docker Compose 分 staging / 生产两套环境编排，另备回滚编排，按能力开关灰度上线；Git 分支协作与 CI 发版门禁；Nomad 调度异构 Worker；熟悉 K8s 与服务网格的容器化部署</li>
         </ul>
@@ -393,7 +384,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
           <dt>主力</dt><dd>Python（Asyncio 异步编程）/ FastAPI · TypeScript / React / Vite · Node.js · PostgreSQL + pgvector · Redis · Docker / Compose · Temporal · Linux · Git</dd>
           <dt>Agent / LLM</dt><dd>LangGraph / LangChain / LlamaIndex / OpenAI Agents SDK / AutoGen / CrewAI / Mastra / Vercel AI SDK / Dify · MCP Server 开发 · Function / Tool Calling · Structured Output · CoT / ReAct / Few-shot · Langfuse / LangSmith / OpenTelemetry · RAGAS</dd>
           <dt>模型</dt><dd>经 OpenAI 兼容协议统一接入：GPT · Claude · DeepSeek · 通义千问 Qwen / Qwen3-8B · Llama · 豆包 / Seedance · 智谱 GLM · Kimi · Vidu · bge-m3 / bge-reranker</dd>
-          <dt>模型工程</dt><dd>vLLM / Ollama 私有化部署 · 模型量化 · 垂直 SLM · Unsloth / PEFT · QLoRA / LoRA · SFT · 留出集与规则验收 · LoRA 适配器多机部署 · ModelScope · Transformer 与 LLM 推理机制</dd>
+          <dt>模型工程</dt><dd>Qwen3.5 · SFT / RLHF · 剪枝 / 量化 / 蒸馏 · 小模型替换外部调用 · 图像 LoRA · vLLM / Ollama 私有化部署 · 模型网关</dd>
           <dt>平台架构</dt><dd>Java（Spring Boot / Spring Cloud）· K8s · 服务网格（Istio）· Prometheus / Grafana / ELK · 高并发任务调度 · 流式处理（Flink / Spark，实时 RAG / 流式 Agent）</dd>
           <dt>熟练</dt><dd>React Native · Electron · Go（模型网关二次开发与健康探针）· MySQL · MongoDB · Milvus / Qdrant / Chroma / Pinecone · MinIO · Celery · FFmpeg · CI/CD · 数据结构与算法 · 传统 NLP（实体抽取、文本分类）</dd>
           <dt>AI Coding</dt><dd>Cursor · Claude Code · Codex · GitHub Copilot</dd>
@@ -424,7 +415,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
           <li><span class="k">需求与产品：</span>跟岗观察并访谈编剧与本地化编辑，把改写经验拆成节点规则、质检清单与验收标准，写成 PRD 经评审后排期；上线后按人工介入时长、单任务成本与编辑反馈持续迭代</li>
           <li><span class="k">编排：</span>10 步 / 16 个 LLM 节点的有向图，人工、交接、全自动三种模式，主笔与质检双角色互评改写；单任务端到端 1.5–3 小时、人工介入 5–15 分钟、30–60 万 token、成本 ¥30–100</li>
           <li><span class="k">人机协作：</span>各节点执行过程经 SSE 流式推送到前端，编辑可在任意节点打断、修改中间稿后交回模型继续执行；交接时携带上下文与待确认事项</li>
-          <li><span class="k">质量评测：</span>质检角色兼任 Judge，按情节忠实度、本地化合规、人物一致性等维度打分，定期与人工评审抽样比对一致性；提示词与模型变更先灰度 A/B，再全量</li>
+          <li><span class="k">质量评测：</span>质检角色按情节忠实度、本地化合规、人物一致性打分，再抽样交给人工评审核对；质检分不直接当作最终评测；提示词与模型变更先灰度 A/B，再全量</li>
           <li><span class="k">可观测：</span>Langfuse 追踪每个节点的 token、成本、延迟与提示词版本，用于定位成本异常节点和回溯质量退化</li>
           <li><span class="k">检索难点：</span>索引侧是看图生成的客观外貌描述，查询侧是下游生图提示词（夹带大量分辨率与工作流噪声），两边语义空间不一致。因此先把查询归一化成与索引同构的格式，再做向量检索</li>
           <li><span class="k">数据建模：</span>1024 维向量列建 HNSW（余弦距离），风格 / 性别 / 年代建 B-tree 做预过滤，避免全库向量扫描；召回 Top50 后交重排模型精排</li>
@@ -436,12 +427,12 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
 
       <article class="block">
         <h3><span class="n">02</span> AI 漫剧全流程制作平台 <span class="when">2025.11 – 至今</span></h3>
-        <p class="byline">2025.11 起技术负责人（架构 + 主干代码）· 带队约 10 人 · 此前产品经理阶段已完成需求定义与方案筹备</p>
+        <p class="byline">2025.11 起研发负责人（架构 + 主干代码）· 带队约 10 人 · 统筹制作管线，以及制片管理与成本计算平台</p>
         <ul class="kpis">
-          <li><b>TOP 1</b>腾讯视频冒险榜</li>
+          <li><b>TOP 1 ×3</b>分类电影榜</li>
+          <li><b>17009</b>《宝莲灯》站内热度</li>
           <li><b>约 100 → 3 人</b>单剧最小编制</li>
           <li><b>¥50–100 / 分钟</b>成片成本</li>
-          <li><b>5,000+ 分钟</b>单月自动化产出</li>
         </ul>
         <ul class="tags">
           <li>React / TypeScript</li><li>智能体画布</li><li>状态机</li><li>FastAPI</li><li>LoRA</li><li>WebSocket</li><li>分布式 Worker</li><li>Electron</li><li>MCP / Skills</li>
@@ -449,7 +440,8 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
         <p class="hi">把传统需约 100 人（动画师 / 建模师 / 原画）协作的动画制作链路整合进可自动推进的生成管线，<strong>单剧最小编制由约 100 人降到 3 人，成片成本由行业万元级 / 分钟降到 ¥50–100 / 分钟</strong>。</p>
         <ul class="points">
           <li><span class="k">需求与产品：</span>与导演 / 制片、编剧、原画与动画师逐环节梳理传统制作流程，确定哪些环节交给生成管线、哪些保留导演 / 制片审核把关；与业务负责人对齐单剧编制与成本目标，作为验收口径</li>
-          <li><span class="k">产出：</span>管线参与制作的网络大电影《青铜天门之楼兰星骸》上线腾讯视频并获冒险榜 TOP 1；4 部作品登腾讯火龙漫剧首发榜；单月自动化产出 50 部、5,000+ 分钟</li>
+          <li><span class="k">制片与成本：</span>统筹整条制作管线，并搭建制片管理与成本计算平台，按单剧编制、分钟成本和任务消耗排期、取舍。</li>
+          <li><span class="k">产出：</span>公司出品。《诡异降临》《青铜天门之楼兰星骸》《饥明之血疫出现》登顶腾讯视频同时期分类电影榜 TOP 1。《宝莲灯之凡心问天》10 月 31 日上线腾讯视频与极光 TV，站内热度 17009，总榜飙升榜与电影动画榜双 TOP 1，并登顶猫眼全网热度总榜和网络电影实时热度榜，抖音相关话题播放 2.05 亿+。AI 漫剧《整容游戏》《安家有女》等持续出爆款，累计 20+ 款互动游戏，与巨人网络、乐逗游戏、中手游、完美世界及爱奇艺、腾讯视频、芒果 TV、字节跳动合作。单月自动化产出 50 部、5,000+ 分钟。</li>
           <li><span class="k">编排：</span>创意 → 文本拆解 → 实体设定 → 资产生成 → 分镜 → 视频生成 → 验收全链路节点化，每个节点有接口契约、状态与失败恢复</li>
           <li><span class="k">角色一致性：</span>为主要角色训练图像 LoRA；同时经资产库检索（沿用出海剧本改编的检索链路）复用已有项目的角色设定与提示词，保证跨镜头、跨集外观一致，新项目不必从零建角色</li>
           <li><span class="k">智能体画布：</span>Agent 工作流画布与节点状态机一一对应，通过 WebSocket 实时展示各节点状态与产物，制作人员可在任一节点暂停、替换产物或接管，再交回自动流程</li>
@@ -465,23 +457,23 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
         <ul class="kpis">
           <li><b>15,000 条 / 日</b>机器日产能</li>
           <li><b>≈75 人</b>人工日产当量</li>
-          <li><b>万元 → 百元级</b>数字人单条成本</li>
+          <li><b>绿幕实拍</b>约束数字人生成</li>
           <li><b>4 个平台</b>账号矩阵分发</li>
         </ul>
         <ul class="tags">
-          <li>FastAPI</li><li>MySQL / Redis / MinIO</li><li>FFmpeg</li><li>ASR</li><li>开源数字人</li><li>TTS</li><li>Qwen3 QLoRA</li><li>Unsloth</li><li>短钩子 SLM</li><li>outbox</li><li>灰度发版</li>
+          <li>FastAPI</li><li>MySQL / Redis / MinIO</li><li>FFmpeg</li><li>ASR</li><li>绿幕实拍</li><li>全身扫描</li><li>TTS</li><li>小模型替换</li><li>outbox</li><li>灰度发版</li>
         </ul>
         <p class="hi">覆盖素材切条、贴片生成与口播分发三条路径。<strong>机器日产能 15,000 条，约等于 75 人的人工日产（人工约 200 条 / 人日）。</strong></p>
         <ul class="points">
           <li><span class="k">需求与产品：</span>与 30+ 人投放团队对接投放字段、各平台规则与审核规范，把一线反馈与投放数据转成需求优先级；2025.07 起先落地贴片与口播分发，切条路径于 2026.05 正式立项后并入同一平台</li>
           <li><span class="k">切条（2026.05 起）：</span>原片理解 → 语义摘要索引 → 检索召回候选 → 双角色按业务清单复核选片（含 Schema 校验）→ 成片 → 人工审核；Worker 负责转码、烧字幕、角色首次登场识别与黑场 / 短镜头质检</li>
           <li><span class="k">贴片：</span>素材入库 → 转写 → 约 15 秒钩子脚本 → 生成镜头 → 字幕 → 审核 → 合并回原片 → 输出投放字段</li>
-          <li><span class="k">垂直 SLM（短钩子脚本）：</span>为约 15 秒钩子脚本搭建 Qwen3-8B 的 QLoRA 微调（与检索查询归一化不是同一任务）：把结构化知识卡片改写成训练集，锁定留出考题不进训练，用字数和钩子长度规则自动验收，第二轮适配器独立落盘可回滚；训练用 Unsloth + 4bit QLoRA（单卡 24GB），交付只交基座同版本、LoRA 适配器与推理环境</li>
-          <li><span class="k">口播分发：</span>一句话需求 → 改稿 → 口播脚本 → TTS → 数字人驱动形象与口型 → 成片 → 人工审核 → 按账号矩阵分发到视频号 / 小红书 / 抖音 / 大众点评；形象采集仅需手机手持拍摄，<strong>单条成本由万元级降到百元级</strong></li>
+          <li><span class="k">短钩子：</span>约 15 秒钩子脚本改为微调小模型，替换该节点的外部大模型调用；留出集与规则验收先于上线，适配器可回滚。训练、RLHF 与压缩见核心能力「模型工程」。</li>
+          <li><span class="k">数字人：</span>绿幕实拍同步采集表演、微表情与镜头调度，作为生视频模型的约束后再生成、再改、再出；现场全身扫描录入数字人，并做形象授权与确权。导演 Agent 总控，子 Agent 覆盖分镜、剪辑、灯光、资产、场记与剧本。成片人工审核后按账号矩阵分发</li>
           <li><span class="k">可靠性：</span>outbox 可靠投递、竞争消费与心跳超时回收（看门狗）；按项目隔离队列与租约，避免口播渲染挤占投放队列</li>
-          <li><span class="k">线上排障：</span>生产任务长期卡在「分析中」且自动恢复无效。定位到四层叠加根因：Worker 被强杀导致锁未释放、恢复逻辑只判断锁是否存在而不判断持有者存活、启动清理漏扫运行中任务、消费者进程存活但不再消费。修复为持有者已死先释锁再续跑、启动清理覆盖运行中任务、释锁与重投收敛到同一进程、检测到队列持续不排空时定向重启消费者，并补 3 个回归单测、按根因归档复盘</li>
+          <li><span class="k">线上排障：</span>生产任务卡在「分析中」时，按锁持有者是否存活、启动清理是否覆盖运行中任务、消费者是否仍在取任务三层归因，修成释锁后续跑，并补回归用例与复盘。</li>
           <li><span class="k">发版与灰度：</span>发版门禁串起 129 个测试文件、镜像与容器探针、离线质量评测与前端类型检查；staging 与生产分环境编排，按开关灰度并配回滚方案</li>
-          <li class="own"><span class="k">个人交付：</span>整体架构、可靠投递与看门狗主干代码、选片复核链路、短钩子 QLoRA 微调与适配器交付、发版门禁与排障手册；FFmpeg Worker、数字人驱动与平台分发适配由团队实现，我定协议与失败码并 review</li>
+          <li class="own"><span class="k">个人交付：</span>整体架构、可靠投递与看门狗主干代码、选片复核链路、小模型替换外部调用、发版门禁与排障手册；FFmpeg Worker、数字人驱动与平台分发适配由团队实现，绿幕参考约束和数字人录入协议由我定并 review</li>
         </ul>
       </article>
 
@@ -560,7 +552,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
         <h3>早期履历 <span class="when">2014.07 – 2017.03</span></h3>
         <ul class="points">
           <li><span class="k">青岛软媒网络科技有限公司（IT之家）</span> ｜ 2014.07 – 2015.12 ｜ 网页与产品 / 科技专栏编辑 → 栏目主编：负责新闻采编、科技专栏、网页、公众号与实用工具，主编原创视频新闻栏目，<strong>栏目全网播放量过亿</strong>；文章平均阅读 3 万+，精品内容 10 万+</li>
-          <li><span class="k">深圳市蜂群文化传播有限公司</span> ｜ 2016.01 – 2017.03 ｜ 软件开发 / 科技内容运营：独立策划、出镜并运营科技自媒体「撩物君」（微博原创视频博主，<strong>粉丝 33 万+</strong>，多条视频播放破百万、最高 331 万）；为小米、vivo、OPPO 等手机厂商撰写商业企划案与广告创意</li>
+          <li><span class="k">深圳市蜂群文化传播有限公司</span> ｜ 2016.01 – 2017.03 ｜ 互联网内容产品设计：独立策划、出镜并运营科技自媒体「撩物君」（微博原创视频博主，<strong>粉丝 33 万+</strong>，多条视频播放破百万、最高 331 万）；为小米、vivo、OPPO 等手机厂商撰写商业企划案与广告创意</li>
         </ul>
       </article>
 
@@ -582,7 +574,7 @@ code{font-family:var(--mono); font-size:.86em; background:var(--chip); border:1p
 
       <article class="block">
         <h3>太原科技大学 <span class="when">2010.09 – 2014.06</span></h3>
-        <p class="byline">工学学士 · 电气工程</p>
+        <p class="byline">工学学士 · 电气工程及其自动化</p>
       </article>
 
       <article class="block">

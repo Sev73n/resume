@@ -81,9 +81,10 @@ strong{font-weight:650; color:var(--ink)}
 .sec-body{grid-column:2; border-top:1px solid var(--line); padding-top:.7rem; min-width:0}
 
 .headline{font-size:1.08rem; font-weight:650; line-height:1.65; max-width:var(--measure); color:var(--ink)}
+.note{margin-top:.8rem; max-width:var(--measure); font-size:.92rem; color:var(--ink-soft)}
 .headline em{font-style:normal; color:var(--accent-ink)}
 
-.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.55rem; margin-top:1rem}
+.stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem; margin-top:1rem}
 .card{position:relative; background:var(--surface); border:1px solid var(--line-soft); border-radius:8px; padding:.68rem .82rem .72rem; display:flex; flex-direction:column}
 .card .ck{font-size:.72rem; color:var(--muted); line-height:1.4}
 .card .cv{margin-top:.2rem; font-size:1.34rem; font-weight:700; line-height:1.2; font-variant-numeric:tabular-nums; color:var(--ink); white-space:nowrap}
@@ -218,6 +219,7 @@ strong{font-weight:650; color:var(--ink)}
       <p class="eyebrow">Resume · AI Agent Product Design</p>
       <h1 class="name">王麒森</h1>
       <p class="role">AI Agent 产品设计专家 <small>需求洞察 + 产品设计 + 亲手落地 · 2025.11 起带队约 10 人</small></p>
+      <p class="intent"><b>专业身份：</b>TalentsAI 注册专家 · 优达教培合作行业专家 · 研途教育合作讲师</p>
       <p class="intent"><b>求职意向：</b>AI 产品策划 / AI 产品经理 / Agent 设计（Agent 产品、AIGC 内容平台、垂直小模型产品化、AI 赋能业务流程）</p>
       <ul class="contact">
         <li><a href="tel:15614668674">156 1466 8674</a></li>
@@ -256,20 +258,26 @@ strong{font-weight:650; color:var(--ink)}
   <section class="sec" id="summary">
     <div class="sec-head"><span class="idx">01</span><h2>个人概述</h2></div>
     <div class="sec-body">
-      <p class="headline">在一条完整的内容产业链上，从 0 到 1 规划并落地 <em>3 个 AI 内容产品、1 个共享 Agent 平台和一套内部 AI 提效工具</em>，支撑 <em>130+ 人</em>日常生产，人均产能提升 <em>5–10 倍</em>。管线参与制作的网络大电影登上腾讯视频冒险榜 TOP 1。</p>
+      <p class="headline">在一条完整的内容产业链上，从 0 到 1 规划并落地 <em>3 个 AI 内容产品、1 个共享 Agent 平台、制片管理与成本计算平台</em>。作为研发负责人统筹整条制作管线。公司出品的 3 部网络大电影登顶腾讯视频分类电影榜 TOP 1，用来验证这套 Agent 能力。支撑 <em>130+ 人</em>日常生产，人均产能提升 <em>5–10 倍</em>。</p>
 
       <ul class="traits">
         <li><span class="k">懂内容与商业：</span>做过科技媒体栏目主编（栏目全网播放量过亿），一人策划、出镜并运营 33 万+ 粉丝的科技自媒体，为小米、vivo、OPPO 等手机厂商做商业企划与广告创意；在传媒公司任市场总监，服务过钉钉、五菱汽车、德克士、盒马等品牌，负责企业与政府两条业务线的方案、报价与交付验收。</li>
-        <li><span class="k">懂 AI 与工程：</span>能亲手写 Agent 编排与检索的核心代码，需求阶段就能判断技术可行性、成本和风险，PRD 可以直接落到接口契约和验收标准；与火山引擎、Vidu 等模型方配合调参。</li>
+        <li><span class="k">懂 AI 与工程：</span>能亲手写 Agent 编排与检索的核心代码，需求阶段就能判断技术可行性、成本和风险。内容脚本、剧本评价、过审评价，以及工作流里的部分外部调用，改为微调后的小模型。</li>
         <li><span class="k">做产品的方式：</span>先跟岗访谈，把一线人员的经验拆成规则；自动化做到哪一步、人在哪里把关，由业务指标和评测结果决定；多个产品共用一套底座，能复用就不重复建设。</li>
       </ul>
 
       <div class="stats">
         <div class="card hl">
           <span class="badge">外部榜单</span>
-          <p class="ck">腾讯视频 · 冒险榜</p>
-          <p class="cv">TOP 1</p>
-          <p class="cd">另有 4 部作品登腾讯火龙漫剧首发榜</p>
+          <p class="ck">腾讯视频 · 分类电影榜</p>
+          <p class="cv">TOP 1 <small>×3</small></p>
+          <p class="cd">《诡异降临》《青铜天门之楼兰星骸》《饥明之血疫出现》上映期登顶</p>
+        </div>
+        <div class="card hl">
+          <span class="badge">外部榜单</span>
+          <p class="ck">《宝莲灯之凡心问天》</p>
+          <p class="cv">17009 <small>站内热度</small></p>
+          <p class="cd">腾讯视频双榜 TOP 1，猫眼双榜 TOP 1，抖音话题 2.05 亿+</p>
         </div>
         <div class="card hl">
           <span class="badge">人效</span>
@@ -288,24 +296,9 @@ strong{font-weight:650; color:var(--ink)}
           <p class="cd">约等于 75 人的人工日产</p>
         </div>
         <div class="card">
-          <p class="ck">数字人口播单条成本</p>
-          <p class="cv">万元 → 百元级</p>
-          <p class="cd">运营用手机即可自助建形象</p>
-        </div>
-        <div class="card">
-          <p class="ck">日常使用人数</p>
-          <p class="cv">130+ <small>人</small></p>
-          <p class="cd">100+ 制作、30+ 投放每天在用</p>
-        </div>
-        <div class="card">
-          <p class="ck">迭代节奏</p>
-          <p class="cv">164 <small>次发版 / 4 个月</small></p>
-          <p class="cd">切条产品平均每周约 9 次，合入 84 个 PR</p>
-        </div>
-        <div class="card">
           <p class="ck">模型调用综合成本</p>
           <p class="cv">−30%+</p>
-          <p class="cd">统一网关、本地推理分流与供应商比价</p>
+          <p class="cd">统一网关、本地推理，以及小模型替换部分外部调用</p>
         </div>
       </div>
     </div>
@@ -328,10 +321,7 @@ strong{font-weight:650; color:var(--ink)}
           </tbody>
         </table>
       </div>
-      <ul class="traits">
-        <li><span class="k">上下游数据互通：</span>剧本中台的切分结果被制作平台直接调用；制作平台的成片进入投放平台做切条、贴片和分发；人物资产检索在改编和制作两个产品之间复用。</li>
-        <li><span class="k">统一规则：</span>三条产线共用一套接口规范、人工审批节点和失败恢复规则，新产品可以直接接入底座，不用从零搭。</li>
-      </ul>
+      <p class="note">剧本切分直接进入制作，成片再进入投放。三条产线共用接口、审批和失败恢复，制片管理与成本计算平台按编制、分钟成本和任务消耗排期。</p>
     </div>
   </section>
 
@@ -365,7 +355,7 @@ strong{font-weight:650; color:var(--ink)}
           <ul>
             <li><span class="k">单位成本模型：</span>按单任务成本、每分钟成片成本、单条素材成本衡量产品价值，用来决定需求优先级和方案取舍。</li>
             <li><span class="k">计费产品：</span>多用户 SaaS 计费与运营后台；额度按「预占 → 成功扣费 → 失败释放」三段式结算，避免任务失败时多扣或漏扣。</li>
-            <li><span class="k">降本：</span>统一模型网关、本地推理分流与供应商比价，模型调用综合成本降低 30%+。</li>
+            <li><span class="k">降本：</span>统一模型网关、本地推理分流与供应商比价，模型调用综合成本降低 30%+。内容脚本、剧本评价、过审评价，以及 Agent 工作流里的部分外部调用，改为微调后的小模型。</li>
           </ul>
         </article>
         <article class="cap">
@@ -386,12 +376,12 @@ strong{font-weight:650; color:var(--ink)}
 
       <article class="block">
         <h3><span class="n">01</span> AI 漫剧全流程制作平台 <span class="when">2025.11 – 至今</span></h3>
-        <p class="byline">2025.11 起技术负责人（兼产品负责人）· 带队约 10 人 · 此前产品经理阶段已完成需求定义与方案筹备</p>
+        <p class="byline">2025.11 起研发负责人（兼产品负责人）· 带队约 10 人 · 统筹制作管线，以及制片管理与成本计算平台</p>
         <ul class="kpis">
-          <li><b>TOP 1</b>腾讯视频冒险榜</li>
+          <li><b>TOP 1 ×3</b>分类电影榜</li>
+          <li><b>17009</b>《宝莲灯》站内热度</li>
           <li><b>约 100 → 3 人</b>单剧最小编制</li>
           <li><b>¥50–100 / 分钟</b>成片成本</li>
-          <li><b>5,000+ 分钟</b>单月自动化产出</li>
         </ul>
         <ul class="points">
           <li><span class="k">业务问题：</span>传统动画制作要动画师、建模师、原画约 100 人协作，单部成本高、周期长，难以支撑漫剧的批量产出。</li>
@@ -408,7 +398,7 @@ strong{font-weight:650; color:var(--ink)}
           </li>
           <li><span class="k">生态合作与迭代：</span>2025.11 起配合 Vidu 调参，先做半自动出片；2026.02 起配合火山引擎研发调 Seedance 2.0，借新模型把默认模式从人工推进改为全自动，只在导演 / 制片验收、审核红线等不可逆节点保留人工。</li>
           <li><span class="k">产品闭环：</span>上游补齐内容验收与审核红线（自动打码、黑场 / 短镜头质检），下游接入投放、二创、人物名贴片与自动配乐，从「做出来」延伸到「能播、能投」。</li>
-          <li><span class="k">结果：</span>单剧最小编制由约 100 人降到 3 人，成片成本由行业万元级 / 分钟降到 ¥50–100 / 分钟；单月自动化产出 50 部、5,000+ 分钟；网络大电影《青铜天门之楼兰星骸》获腾讯视频冒险榜 TOP 1，《宗主别撩了：四位尊上要疯了》《钢枪之吻》《诡异降临》《常春藤密室游戏之致命指令》登腾讯火龙漫剧首发榜。</li>
+          <li><span class="k">结果：</span>单剧最小编制由约 100 人降到 3 人，成片成本由行业万元级 / 分钟降到 ¥50–100 / 分钟；单月自动化产出 50 部、5,000+ 分钟。公司出品：《诡异降临》《青铜天门之楼兰星骸》《饥明之血疫出现》登顶腾讯视频上映期分类电影榜 TOP 1。《宝莲灯之凡心问天》10 月 31 日上线腾讯视频与极光 TV，站内热度 17009，总榜飙升榜与电影动画榜双 TOP 1，并登顶猫眼全网热度总榜和网络电影实时热度榜，抖音相关话题播放 2.05 亿+。AI 漫剧《整容游戏》《安家有女》等持续出爆款，累计 20+ 款互动游戏，与巨人网络、乐逗游戏、中手游、完美世界及爱奇艺、腾讯视频、芒果 TV、字节跳动合作。</li>
         </ul>
       </article>
 
@@ -418,7 +408,7 @@ strong{font-weight:650; color:var(--ink)}
         <ul class="kpis">
           <li><b>15,000 条 / 日</b>机器日产能</li>
           <li><b>≈75 人</b>人工日产当量</li>
-          <li><b>万元 → 百元级</b>数字人单条成本</li>
+          <li><b>绿幕实拍</b>约束数字人生成</li>
           <li><b>164 次</b>4 个月生产发版</li>
         </ul>
         <ul class="points">
@@ -427,25 +417,24 @@ strong{font-weight:650; color:var(--ink)}
           <li><span class="k">产品设计：</span>拆成三条产品路径，按制作、审核、批次管理划分多角色工作台。
             <ul class="sub">
               <li><span class="k">素材切条（2026.05 起）：</span>自动理解原片，按投放需要选出高光片段；AI 主笔与质检两个角色按业务清单复核选片，再成片、人工审核。</li>
-              <li><span class="k">贴片生成：</span>素材入库 → 转写 → 约 15 秒钩子脚本 → 生成镜头 → 字幕 → 审核 → 合回原片 → 输出投放字段。</li>
-              <li><span class="k">短钩子小模型：</span>约 15 秒钩子脚本改为 Qwen3-8B 的 QLoRA 适配器，不直接调大模型。验收规则和留出考题先于训练确定；多机部署只交付可回滚的适配器，不交出训练环境与原始语料。</li>
-              <li><span class="k">数字人口播分发：</span>一句话需求 → 改稿 → 口播脚本 → 配音 → 数字人成片 → 人工审核 → 按账号矩阵分发到视频号、小红书、抖音、大众点评。</li>
+              <li><span class="k">贴片生成：</span>素材入库 → 转写 → 约 15 秒钩子脚本（该节点改用微调小模型，替换外部大模型；留出集和验收先于上线，适配器可回滚）→ 生成镜头 → 字幕 → 审核 → 合回原片 → 输出投放字段。</li>
+              <li><span class="k">数字人：</span>绿幕实拍采集表演、微表情和镜头，作为生视频模型的约束；现场全身扫描录入数字人，并做形象授权与确权。成片经人工审核后，按账号矩阵分发到视频号、小红书、抖音、大众点评。</li>
             </ul>
           </li>
         </ul>
         <div class="decision">
-          <h4><span>关键决策</span>数字人口播的门槛定在哪里</h4>
+          <h4><span>关键决策</span>数字人如何被现场控制</h4>
           <dl>
-            <dt>两个选项</dt><dd>一是棚拍加建模师做高精度形象，效果最好，但单条成本万元级、周期长，每次都要依赖外部团队；二是手机手持采集加开源数字人驱动，画质够用，运营可以自助完成。</dd>
-            <dt>判断依据</dt><dd>投放素材生命周期短、需求量大、要频繁换人设和话术，决定投放效果的是产量和上新速度，而不是极致画质。</dd>
-            <dt>选择与配套</dt><dd>选第二种，把门槛定在「运营自己就能建形象」，只需手机手持拍一段正面说话；形象采集质量不达标就提示重采，不进渲染队列，避免浪费算力。</dd>
-            <dt>结果</dt><dd><strong>数字人单条成本由万元级降到百元级</strong>，运营不再依赖外部团队建形象。</dd>
+            <dt>问题</dt><dd>传统棚拍加建模师能做高精度形象，但成本高、改一次慢；直接生成又缺少现场表演、微表情和镜头约束。</dd>
+            <dt>做法</dt><dd>绿幕前完成真人实拍，把表演、微表情和镜头调度交给生视频模型作参考。绿幕加 AI 再降一层搭景和数字化布景成本。</dd>
+            <dt>Agent 闭环</dt><dd>现场先完成绿幕表演和镜头。导演 Agent 据此组织分镜、剪辑、资产和剧本，再交给生视频模型生成、修改、出片。现场灯光由拍摄组负责。</dd>
+            <dt>数字人入口</dt><dd>现场全身扫描录入数字人，并对数字化形象做授权与确权，作为进入后续创作的关口。</dd>
           </dl>
         </div>
         <ul class="points">
           <li><span class="k">其他取舍：</span>成片审核通过后才进入分发，某个平台发布失败只在该平台重试，不回滚已过审的成片；按项目隔离队列，避免口播渲染挤占投放素材的产能。</li>
           <li><span class="k">质量与上线：</span>每条路径都在成片后设人工审核；发版前统一过测试、离线质量评测与门禁，按开关灰度上线并备回滚方案。切条路径 2026.05 立项后 4 个月生产发版 164 次，线上问题按根因写正式复盘（4 份），不按单个任务打补丁。</li>
-          <li><span class="k">结果：</span>机器日产能 15,000 条，约等于 75 人的人工日产；数字人单条成本由万元级降到百元级；切条路径压测单日成片 1,562 条（约 6,199 分钟），承接 54 个项目，媒体队列零失败。</li>
+          <li><span class="k">结果：</span>机器日产能 15,000 条，约等于 75 人的人工日产；切条路径压测单日成片 1,562 条（约 6,199 分钟），承接 54 个项目，媒体队列零失败。</li>
         </ul>
       </article>
 
@@ -462,7 +451,7 @@ strong{font-weight:650; color:var(--ink)}
           <li><span class="k">用户与需求：</span>跟岗观察并访谈编剧与本地化编辑，把改写经验拆成节点规则、质检清单与验收标准，写成 PRD，评审后排期；在日本生活 3 年的经历用于判断目标市场的题材禁忌和人物关系尺度。</li>
           <li><span class="k">产品设计：</span>
             <ul class="sub">
-              <li><span class="k">改编工作台：</span>10 步 / 16 个 LLM 节点的改写流程，主笔与质检两个 AI 角色互评；提供人工、交接、全自动三种推进模式，编辑可以在任意节点打断、修改后交回模型继续。</li>
+              <li><span class="k">改编工作台：</span>10 步 / 16 个 LLM 节点的改写流程，主笔与质检两个 AI 角色互评；提供人工、交接、全自动三种推进模式，编辑可以在任意节点打断、修改后交回模型继续。内容脚本、剧本评价和过审评价改用微调后的小模型，替换这些节点的外部大模型。</li>
               <li><span class="k">视频 / 漫画转剧本：</span>分集转写后合成全剧，自动分析人物、场景与情节，支持视频和漫画两条工作流。</li>
               <li><span class="k">配套能力：</span>多角色 TTS 配音与分镜切割，把「文稿 → 剧本 → 分镜」做成一个工作台。</li>
               <li><span class="k">剧本中台：</span>剧本规范化切分入库、可检索、可回指原文位置，作为下游制作平台固定调用的数据源。</li>
@@ -537,7 +526,7 @@ strong{font-weight:650; color:var(--ink)}
         <ul class="points">
           <li><span class="k">2025.06 – 2025.10：</span>漫剧管线产品经理；主责出海剧本改编与营销自动化的产品定义、PRD 与验收，并筹备漫剧制作平台方案，对接编剧、导演 / 制片、原画与设计师、投放运营、业务负责人与外部模型厂商。</li>
           <li><span class="k">2025.11 – 2026.01：</span>研发组长，带约 10 人落地各产线技术方案与核心开发，主导验收标准；推广 AI 编程工具，沉淀 30+ Skill（2026.05 起产品化为 Skill 中心）。</li>
-          <li><span class="k">2026.02 – 至今：</span>研发主管，对 AI 内容产品的业务结果与技术交付负责；把三条产线收敛到同一套接口规范与失败恢复规则，延续并扩展 2026.01 启动的 Agent 底座与算力调度。</li>
+          <li><span class="k">2026.02 – 至今：</span>研发主管，统筹制作管线与制片管理、成本计算平台，对内容产品的业务结果与技术交付负责；三条产线共用一套接口规范与失败恢复规则。</li>
           <li><span class="k">2024.06 – 2025.05：</span>动漫番剧市场营销与平台对接（腾讯视频、红果、B 站、优酷、爱奇艺），梳理上架 / 排期 / 投放字段与审核规范，把账号矩阵与平台规则固化为可执行清单，成为后续营销自动化产线的需求输入。</li>
         </ul>
       </article>
@@ -549,14 +538,7 @@ strong{font-weight:650; color:var(--ink)}
           <li><span class="k">市场总监阶段（2023.06 – 2024.05）：</span>负责企业传媒与政府软件两条业务线的方案、报价与交付验收。</li>
           <li><span class="k">需求与方案：</span>直接对接企业负责人、政府部门与客户宣发部门做需求调研，编写技术方案书和投标文件；负责政府项目的立项、验收材料编写及合规流程。</li>
           <li><span class="k">产品交付：</span>为中国中车等企业客户交付 Unity 产品展示沙盘、展会数字人、展会交互机器人、NFC 智能价签、企业微信小程序、投放平台后端与自动客服。</li>
-          <li><span class="k">企业内容服务：</span>带领苏州团队与上海分部，为品牌客户从需求出发做内容营销方案与执行，兼做 MCN 与新媒体运营：
-            <ul class="sub">
-              <li><span class="k">钉钉：</span>围绕品牌新 LOGO 设计为期 2 个月的营销计划，3 条长视频，B 站涨粉 3 万+、互动评论 1,000+。</li>
-              <li><span class="k">五菱汽车（上海分部操盘）：</span>打造「人民代步车」接地气的抖音内容，配合直播带货，直播人气 10 万+，单季度涨粉 8 万+。</li>
-              <li><span class="k">德克士：</span>以「火辣新味道」为切入点策划 5 条短视频广告，配合平台运营与时事营销做差异化，当季拿下线上外卖平台销售冠军。</li>
-              <li><span class="k">盒马：</span>深入原产地拍摄，突出「产地到用户 48 小时」的新鲜卖点，配合淘宝事件营销，助力三线城市下沉。</li>
-            </ul>
-          </li>
+          <li><span class="k">企业内容服务：</span>带领苏州团队与上海分部服务钉钉、五菱汽车、德克士、盒马。钉钉 B 站涨粉 3 万+；五菱直播人气 10 万+、单季涨粉 8 万+；德克士当季拿下线上外卖平台销售冠军。</li>
         </ul>
       </article>
 
@@ -595,7 +577,7 @@ strong{font-weight:650; color:var(--ink)}
 
       <article class="block">
         <h3>太原科技大学 <span class="when">2010.09 – 2014.06</span></h3>
-        <p class="byline">工学学士 · 电气工程</p>
+        <p class="byline">工学学士 · 电气工程及其自动化</p>
       </article>
 
       <article class="block">
